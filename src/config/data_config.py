@@ -88,25 +88,6 @@ DATASETS = {
         "cal_reactive": 1.0
     },
 
-    # Building Load w/ EV 
-    #columns: DateTime, RealPower
-    "HopkinsBuilding": {
-        "raw_filename": "BuildingLoadWithEV/HopkinsBuilding.csv",
-        "raw_ev_filename": "BuildingLoadWithEV/HopkinsEV.csv",
-        "formatted_filename": "HopkinsBuilding_with_ev_formatted.csv",
-        "type": "loadwev",
-        "cal_real": 0.35,
-        "cal_reactive": 0.5
-    },
-    "PoliceBuilding": {
-        "raw_filename": "BuildingLoadWithEV/PoliceBuilding.csv",
-        "raw_ev_filename": "BuildingLoadWithEV/PoliceEV.csv",
-        "formatted_filename": "PoliceBuilding_with_ev_formatted.csv",
-        "type": "loadwev",
-        "cal_real": 0.4,
-        "cal_reactive": 0.7
-    },
-
     # PV Generators
     #columns: DateTime, RealPower
     "BioEngineeringPV": {
