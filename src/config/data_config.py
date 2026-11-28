@@ -105,11 +105,6 @@ DATASETS = {
         "formatted_filename": "BSB_LibraryPV_formatted.csv",
         "type": "pv",
     },
-    "BSB_BuildingPV": {
-        "raw_filename": "PVGenerator/BSB_BuildingPV.csv",
-        "formatted_filename": "BSB_BuildingPV_formatted.csv",
-        "type": "pv",
-    },
     "CUP_PV": {
         "raw_filename": "PVGenerator/CUP_PV.csv",
         "formatted_filename": "CUP_PV_formatted.csv",
@@ -155,11 +150,6 @@ DATASETS = {
         "formatted_filename": "KeelingB_PV_formatted.csv",
         "type": "pv",
     },
-    "KyoceraSkylinePV": {
-        "raw_filename": "PVGenerator/KyoceraSkylinePV.csv",
-        "formatted_filename": "KyoceraSkylinePV_formatted.csv",
-        "type": "pv",
-    },
     "LeichtagPV": {
         "raw_filename": "PVGenerator/LeichtagPV.csv",
         "formatted_filename": "LeichtagPV_formatted.csv",
@@ -173,11 +163,6 @@ DATASETS = {
     "MESOM_PV": {
         "raw_filename": "PVGenerator/MESOM_PV.csv",
         "formatted_filename": "MESOM_PV_formatted.csv",
-        "type": "pv",
-    },
-    "OslerParkingPV": {
-        "raw_filename": "PVGenerator/OslerParkingPV.csv",
-        "formatted_filename": "OslerParkingPV_formatted.csv",
         "type": "pv",
     },
     "PriceCenterA_PV": {
@@ -198,11 +183,6 @@ DATASETS = {
     "SME_SolarPV": {
         "raw_filename": "PVGenerator/SME_SolarPV.csv",
         "formatted_filename": "SME_SolarPV_formatted.csv",
-        "type": "pv",
-    },
-    "PowellPV": {
-        "raw_filename": "PVGenerator/PowellPV.csv",
-        "formatted_filename": "PowellPV_formatted.csv",
         "type": "pv",
     },
     "StephenBirchPV": {
